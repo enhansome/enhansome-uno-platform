@@ -53,7 +53,7 @@ This is a list of **awesome resources** for users of Uno Platform. **If you find
 ## Community
 
 * [Discord](https://platform.uno/discord) - Official chat server for questions, help and announcements.
-* [GitHub Discussions](https://github.com/unoplatform/uno/discussions) ⭐ 10,139 | 🐛 2,490 | 🌐 C# | 📅 2026-11-28 - Q\&A, ideas and show-and-tell forum on the main repository.
+* [GitHub Discussions](https://github.com/unoplatform/uno/discussions) ⭐ 10,139 | 🐛 2,536 | 🌐 C# | 📅 2026-11-29 - Q\&A, ideas and show-and-tell forum on the main repository.
 * [Stack Overflow](https://stackoverflow.com/questions/tagged/uno-platform) - Q\&A tag for framework and tooling questions.
 * [X (Twitter)](https://x.com/UnoPlatform) - Official account for release news and community highlights.
 * [LinkedIn](https://www.linkedin.com/company/uno-platform/) - Official company page with product and release updates.
@@ -62,11 +62,11 @@ This is a list of **awesome resources** for users of Uno Platform. **If you find
 
 ## Repositories
 
-* [Uno Platform](https://github.com/unoplatform/uno) ⭐ 10,139 | 🐛 2,490 | 🌐 C# | 📅 2026-11-28 - Main repository of Uno Platform, including the full API surface of UWP/WinUI, the best place to submit issues and contribute.
-* [Uno Samples](https://github.com/unoplatform/Uno.Samples) ⭐ 265 | 🐛 147 | 🌐 C# | 📅 2026-11-25 - A growing collection of code samples and snippets.
-* [Uno Themes](https://github.com/unoplatform/Uno.Themes) ⭐ 186 | 🐛 216 | 🌐 C# | 📅 2026-11-27 - Material and Cupertino theme library for Uno Platform apps. In addition, includes advanced controls based on Android/iOS developer guidelines.
-* [Uno Gallery](https://github.com/unoplatform/Uno.Gallery) ⭐ 171 | 🐛 164 | 🌐 C# | 📅 2026-11-12 - Controls and API gallery app. Includes live examples of most built-in controls and features along with easy to use code snippets.
-* [Uno Toolkit](https://github.com/unoplatform/uno.toolkit.ui) ⭐ 109 | 🐛 237 | 🌐 C# | 📅 2026-11-27 - Multiplatform-first UI component library to speed up application development. Also provides Material and Cupertino styles for the included components.
+* [Uno Platform](https://github.com/unoplatform/uno) ⭐ 10,139 | 🐛 2,536 | 🌐 C# | 📅 2026-11-29 - Main repository of Uno Platform, including the full API surface of UWP/WinUI, the best place to submit issues and contribute.
+* [Uno Samples](https://github.com/unoplatform/Uno.Samples) ⭐ 265 | 🐛 145 | 🌐 C# | 📅 2026-11-25 - A growing collection of code samples and snippets.
+* [Uno Themes](https://github.com/unoplatform/Uno.Themes) ⭐ 186 | 🐛 214 | 🌐 C# | 📅 2026-11-29 - Material and Cupertino theme library for Uno Platform apps. In addition, includes advanced controls based on Android/iOS developer guidelines.
+* [Uno Gallery](https://github.com/unoplatform/Uno.Gallery) ⭐ 171 | 🐛 163 | 🌐 C# | 📅 2026-11-12 - Controls and API gallery app. Includes live examples of most built-in controls and features along with easy to use code snippets.
+* [Uno Toolkit](https://github.com/unoplatform/uno.toolkit.ui) ⭐ 109 | 🐛 233 | 🌐 C# | 📅 2026-11-28 - Multiplatform-first UI component library to speed up application development. Also provides Material and Cupertino styles for the included components.
 * [Uno Core](https://github.com/unoplatform/Uno.Core) ⭐ 41 | 🐛 12 | 🌐 C# | 📅 2026-11-03 - Provides a set of reusable utilities and helpers. Used by the main Uno Platform repository.
 * [Uno UI Test](https://github.com/unoplatform/Uno.UITest) ⭐ 12 | 🐛 25 | 🌐 C# | 📅 2026-11-27 - Xamarin.UITest-style UI testing, using Selenium for WebAssembly and Xamarin.UITest for Android and iOS.
 
@@ -87,7 +87,7 @@ This is a list of **awesome resources** for users of Uno Platform. **If you find
 
 ### AI
 
-* [Uno Platform Studio Agent Plugin](https://github.com/unoplatform/studio) ⭐ 11 | 🐛 53 | 🌐 C# | 📅 2026-11-27 - Agent plugin with an app-building agent, topic skills (MVUX, navigation, Toolkit, themes, testing) and Hot Reload hooks for Claude Code, GitHub Copilot and Codex.
+* [Uno Platform Studio Agent Plugin](https://github.com/unoplatform/studio) ⭐ 11 | 🐛 54 | 🌐 C# | 📅 2026-11-29 - Agent plugin with an app-building agent, topic skills (MVUX, navigation, Toolkit, themes, testing) and Hot Reload hooks for Claude Code, GitHub Copilot and Codex.
 * [dotnet-agentic-engineering (dna)](https://github.com/VincentH-Net/dotnet-agentic-engineering) ⭐ 11 | 🐛 2 | 🌐 C# | 📅 2026-11-17 - Agent directives, skills and tooling that detect a repo's stack (MVUX or MVVM, C# Markup, design system, SDK version) and install a matching skill set.
 * [Uno Platform Skills](https://github.com/noknowscode/UnoPlatformSkills) ⭐ 5 | 🐛 0 | 📅 2026-04-07 - Claude Code skills covering MVUX, navigation, Toolkit, Material theming, C# Markup, WebAssembly and WPF migration.
 * [Uno Platform MCP](https://platform.uno/mcp/) - Free remote MCP server that grounds AI agents in the current documentation and API references.
@@ -97,11 +97,11 @@ This is a list of **awesome resources** for users of Uno Platform. **If you find
 
 ### Build and Deployment
 
-* [Velopack](https://github.com/velopack/velopack) ⭐ 2,496 | 🐛 55 | 🌐 C# | 📅 2026-11-27 - Installer and auto-update framework for desktop apps, with an official Uno sample and setup guide.
+* [Velopack](https://github.com/velopack/velopack) ⭐ 2,499 | 🐛 55 | 🌐 C# | 📅 2026-11-27 - Installer and auto-update framework for desktop apps, with an official Uno sample and setup guide.
 * [Uno.Wasm.Bootstrap](https://github.com/unoplatform/Uno.Wasm.Bootstrap) ⭐ 383 | 🐛 81 | 🌐 WebAssembly | 📅 2026-11-13 - MSBuild package that builds and hosts .NET code in the browser via WebAssembly, with AOT and PWA support.
 * [DependencyPropertyGenerator](https://github.com/HavenDV/DependencyPropertyGenerator) ⭐ 155 | 🐛 4 | 🌐 C# | 📅 2026-11-23 - Source generator for dependency properties, routed events and weak events, with automatic Uno detection.
 * [Uno.Check](https://github.com/unoplatform/uno.check) ⭐ 48 | 🐛 108 | 🌐 C# | 📅 2026-11-28 - CLI that checks and installs the SDKs, workloads and tooling needed for each target platform.
-* [Uno.Templates and Uno.Sdk](https://github.com/unoplatform/uno.templates) ⭐ 29 | 🐛 123 | 🌐 C# | 📅 2026-11-28 - The `dotnet new` app and library templates plus the single-project MSBuild SDK they build on.
+* [Uno.Templates and Uno.Sdk](https://github.com/unoplatform/uno.templates) ⭐ 29 | 🐛 123 | 🌐 C# | 📅 2026-11-29 - The `dotnet new` app and library templates plus the single-project MSBuild SDK they build on.
 * [Uno.Resizetizer](https://github.com/unoplatform/uno.resizetizer) ⭐ 18 | 🐛 67 | 🌐 C# | 📅 2026-11-18 - Build-time generation of app icons, splash screens and scaled images from SVG or PNG sources.
 * [Uno.XamlMerge.Task](https://github.com/unoplatform/uno.xamlmerge.task) ⭐ 7 | 🐛 8 | 🌐 C# | 📅 2026-11-11 - MSBuild task that merges a control library's resource dictionaries into a single file for faster resource lookup.
 
@@ -114,7 +114,7 @@ This is a list of **awesome resources** for users of Uno Platform. **If you find
 ### Toolkits
 
 * [Windows Community Toolkit](https://github.com/CommunityToolkit/Windows) ⭐ 1,092 | 🐛 246 | 🌐 C# | 📅 2026-11-26 - Microsoft-backed collection of WinUI controls, helpers and extensions that ships builds for every target.
-* [Uno Extensions](https://github.com/unoplatform/uno.extensions) ⭐ 101 | 🐛 405 | 🌐 C# | 📅 2026-11-28 - NuGet packages for navigation, DI, configuration, HTTP, localization and the MVUX reactive pattern.
+* [Uno Extensions](https://github.com/unoplatform/uno.extensions) ⭐ 101 | 🐛 404 | 🌐 C# | 📅 2026-11-29 - NuGet packages for navigation, DI, configuration, HTTP, localization and the MVUX reactive pattern.
 * [CherylUI.Uno](https://github.com/kikipoulet/CherylUI.Uno) ⭐ 85 | 🐛 0 | 🌐 C# | 📅 2026-06-03 - Mobile-styled controls and styles ported from the CherylUI library.
 * [dt (搬运工)](https://github.com/Daoting/dt) ⭐ 61 | 🐛 9 | 🌐 C# | 📅 2026-11-17 - Chinese-language framework for rapid line-of-business apps, with reusable client controls and backend microservices.
 * [Flowery.Uno](https://github.com/tobitege/Flowery.Uno) ⭐ 17 | 🐛 6 | 🌐 C# | 📅 2026-11-23 - Over 100 DaisyUI-inspired themed controls, localized in 12 languages.
@@ -126,14 +126,14 @@ This is a list of **awesome resources** for users of Uno Platform. **If you find
 ### Controls
 
 * [ScottPlot](https://github.com/ScottPlot/ScottPlot) ⭐ 6,814 | 🐛 254 | 🌐 C# | 📅 2026-08-15 - Interactive plotting library built for large scientific and high-density datasets.
-* [LiveCharts2](https://github.com/Live-Charts/LiveCharts2) ⭐ 5,510 | 🐛 55 | 🌐 C# | 📅 2026-11-28 - Interactive, animated charts, maps and gauges drawn with SkiaSharp.
-* [Mapsui](https://github.com/Mapsui/Mapsui) ⭐ 1,584 | 🐛 160 | 🌐 C# | 📅 2026-11-27 - Map component with tile layers, vector data and touch interaction.
+* [LiveCharts2](https://github.com/Live-Charts/LiveCharts2) ⭐ 5,511 | 🐛 55 | 🌐 C# | 📅 2026-11-29 - Interactive, animated charts, maps and gauges drawn with SkiaSharp.
+* [Mapsui](https://github.com/Mapsui/Mapsui) ⭐ 1,584 | 🐛 158 | 🌐 C# | 📅 2026-11-29 - Map component with tile layers, vector data and touch interaction.
 * [CSharpMath](https://github.com/verybadcat/CSharpMath) ⭐ 459 | 🐛 90 | 🌐 C# | 📅 2026-08-31 - LaTeX math typesetting and rendering, ported from iosMath.
-* [WinUI.TableView](https://github.com/w-ahmad/WinUI.TableView) ⭐ 373 | 🐛 57 | 🌐 C# | 📅 2026-11-27 - Lightweight, fast DataGrid control with Excel-like column filtering, sorting, editing and export.
+* [WinUI.TableView](https://github.com/w-ahmad/WinUI.TableView) ⭐ 373 | 🐛 53 | 🌐 C# | 📅 2026-11-29 - Lightweight, fast DataGrid control with Excel-like column filtering, sorting, editing and export.
 * [FluentIcons](https://github.com/davidxuang/FluentIcons) ⭐ 226 | 🐛 2 | 🌐 C# | 📅 2026-11-19 - Fluent UI System Icons as icon controls, icon sources and markup extensions.
-* [Broadside](https://github.com/michaelstonis/Broadside) ⭐ 114 | 🐛 139 | 🌐 C# | 📅 2026-11-28 - Fully managed PDF library for reading, writing, editing and rendering, with an embeddable viewer.
+* [Broadside](https://github.com/michaelstonis/Broadside) ⭐ 116 | 🐛 137 | 🌐 C# | 📅 2026-11-29 - Fully managed PDF library for reading, writing, editing and rendering, with an embeddable viewer.
 * [WinUI.Dock](https://github.com/qian-o/WinUI.Dock) ⭐ 94 | 🐛 4 | 🌐 C# | 📅 2026-09-21 - Visual Studio-style docking controls, with limited floating-window support.
-* [DesktopFlyouts](https://github.com/0x5bfa/DesktopFlyouts) ⭐ 51 | 🐛 5 | 🌐 C# | 📅 2026-11-28 - Desktop flyouts shown from tray icons or programmatically, including on Linux with X11.
+* [DesktopFlyouts](https://github.com/0x5bfa/DesktopFlyouts) ⭐ 51 | 🐛 6 | 🌐 C# | 📅 2026-11-29 - Desktop flyouts shown from tray icons or programmatically, including on Linux with X11.
 * [RibbonSpace](https://github.com/wieslawsoltes/RibbonSpace) ⭐ 37 | 🐛 7 | 🌐 C# | 📅 2026-11-26 - Office-style ribbon with adaptive layouts, contextual tabs, backstage, Quick Access Toolbar and KeyTips.
 * [Pysar](https://github.com/MriyaLab/Pysar) ⭐ 33 | 🐛 0 | 🌐 C# | 📅 2026-11-01 - Report engine for paginated documents with an in-app report view, PDF export, printing and sharing.
 * [Uno Monaco Editor](https://github.com/unoplatform/uno.monaco.editor) ⭐ 22 | 🐛 1 | 🌐 C# | 📅 2026-11-12 - Monaco (VS Code) code editor control with language providers, diff view and two-way text binding for WebAssembly and desktop.
@@ -145,10 +145,10 @@ This is a list of **awesome resources** for users of Uno Platform. **If you find
 
 ### Graphics
 
-* [SkiaSharp](https://github.com/mono/SkiaSharp) ⭐ 5,647 | 🐛 920 | 🌐 C# | 📅 2026-11-28 - Cross-platform 2D graphics API based on Google's Skia, with XAML canvas views.
+* [SkiaSharp](https://github.com/mono/SkiaSharp) ⭐ 5,649 | 🐛 922 | 🌐 C# | 📅 2026-11-29 - Cross-platform 2D graphics API based on Google's Skia, with XAML canvas views.
 * [Svg.Skia](https://github.com/wieslawsoltes/Svg.Skia) ⭐ 751 | 🐛 3 | 🌐 C# | 📅 2026-11-23 - SVG rendering library with animated SVG controls and inline SVG authoring in XAML.
 * [ProGPU](https://github.com/wieslawsoltes/ProGPU) ⭐ 195 | 🐛 25 | 🌐 C# | 📅 2026-11-23 - WebGPU-based rendering, composition, vector and text engine with an embeddable host control.
-* [Zenith.NET](https://github.com/qian-o/Zenith.NET) ⭐ 191 | 🐛 1 | 🌐 C# | 📅 2026-11-28 - GPU graphics and compute abstraction over DirectX 12, Metal and Vulkan, with a rendering view control.
+* [Zenith.NET](https://github.com/qian-o/Zenith.NET) ⭐ 191 | 🐛 1 | 🌐 C# | 📅 2026-11-29 - GPU graphics and compute abstraction over DirectX 12, Metal and Vulkan, with a rendering view control.
 * [Ab4d.SharpEngine](https://www.ab4d.com/SharpEngine.aspx) - Commercial cross-platform 3D rendering engine built on Vulkan, free for non-commercial open-source projects.
 * [SKCanvasElement](https://platform.uno/docs/articles/controls/SKCanvasElement.html) - Hardware-accelerated SkiaSharp drawing hosted directly in the XAML visual tree.
 * [GLCanvasElement](https://platform.uno/docs/articles/controls/GLCanvasElement.html) - OpenGL rendering through Silk.NET inside the XAML visual tree, with WebGL on WebAssembly.
@@ -156,30 +156,30 @@ This is a list of **awesome resources** for users of Uno Platform. **If you find
 
 ### Media
 
-* [LibVLCSharp](https://github.com/videolan/libvlcsharp) ⭐ 1,832 | 🐛 1 | 🌐 C# | 📅 2026-11-03 - VLC-based media playback bindings with a MediaPlayerElement control for Windows, Android and iOS.
+* [LibVLCSharp](https://github.com/videolan/libvlcsharp) ⭐ 1,834 | 🐛 1 | 🌐 C# | 📅 2026-11-03 - VLC-based media playback bindings with a MediaPlayerElement control for Windows, Android and iOS.
 * [VisioForge Media Framework](https://www.visioforge.com/) - Commercial SDKs for video capture, playback, editing and streaming, including a cross-platform video view control.
 
 ### MVVM
 
-* [R3](https://github.com/Cysharp/R3) ⭐ 4,054 | 🐛 36 | 🌐 C# | 📅 2026-10-08 - Modern reimplementation of Reactive Extensions, with an extension package for dispatcher-timer and rendering-frame providers.
+* [R3](https://github.com/Cysharp/R3) ⭐ 4,053 | 🐛 36 | 🌐 C# | 📅 2026-10-08 - Modern reimplementation of Reactive Extensions, with an extension package for dispatcher-timer and rendering-frame providers.
 * [Shiny Mediator](https://github.com/shinyorg/mediator) ⭐ 55 | 🐛 0 | 🌐 C# | 📅 2026-11-24 - Mediator pattern library with app middleware for caching, offline, resilience and main-thread dispatch.
 * [Microsoft.UI.Reactor for Uno](https://github.com/unoplatform/Uno.microsoft-ui-reactor) ⭐ 18 | 🐛 1 | 🌐 C# | 📅 2026-11-28 - Experimental port of Microsoft's React-style framework for building UI from C# components and hooks without XAML.
 * [Chinook.DynamicMvvm](https://github.com/nventive/Chinook.DynamicMvvm) ⭐ 12 | 🐛 5 | 🌐 C# | 📅 2026-01-20 - Declarative and extensible ViewModels, properties and commands, by nventive.
 * [Chinook.Navigation](https://github.com/nventive/Chinook.Navigation) ⭐ 11 | 🐛 3 | 🌐 C# | 📅 2026-01-19 - ViewModel-first stack, sections and modal navigation, by nventive.
 * [XAML Behaviors for Uno](https://github.com/unoplatform/Uno.XamlBehaviors) ⭐ 8 | 🐛 0 | 🌐 C# | 📅 2026-11-12 - Port of XAML Behaviors with triggers, actions and InvokeCommandAction for non-Windows targets.
 * [Singulink UI Toolkit](https://github.com/Singulink/Singulink.UI) ⭐ 4 | 🐛 0 | 🌐 C# | 📅 2026-11-27 - Strongly typed, deep-linkable MVVM navigation plus a task runner, XAML helpers and trimmed Fluent icon packs.
-* [ReactiveUI.Uno](https://github.com/reactiveui/ReactiveUI.Uno) ⭐ 2 | 🐛 2 | 🌐 C# | 📅 2026-11-28 - ReactiveUI integration with view bases, activation, routing, bindings and schedulers.
+* [ReactiveUI.Uno](https://github.com/reactiveui/ReactiveUI.Uno) ⭐ 2 | 🐛 2 | 🌐 C# | 📅 2026-11-29 - ReactiveUI integration with view bases, activation, routing, bindings and schedulers.
 * [MVx.Observable](https://www.nuget.org/packages/MVx.Observable/) - A (mostly) unopinionated, light-weight alternative to ReactiveUI provided as a library *not a framework*.
 * [Prism](https://prismlibrary.com/) - Framework for building loosely coupled, modular, maintainable, and testable XAML applications.
 * [Microsoft MVVM Toolkit](https://learn.microsoft.com/dotnet/communitytoolkit/mvvm/) - Modern, fast, and modular MVVM library.
 
 ### Dependency Injection
 
-* [Pure.DI](https://github.com/DevTeam/Pure.DI) ⭐ 855 | 🐛 4 | 🌐 C# | 📅 2026-11-28 - Generates dependency injection object graphs at compile time without requiring a runtime container by [Nikolay Pianikov](https://github.com/NikolayPianikov).
+* [Pure.DI](https://github.com/DevTeam/Pure.DI) ⭐ 856 | 🐛 4 | 🌐 C# | 📅 2026-11-28 - Generates dependency injection object graphs at compile time without requiring a runtime container by [Nikolay Pianikov](https://github.com/NikolayPianikov).
 
 ### Integrations
 
-* [Shiny](https://github.com/shinyorg/shiny) ⭐ 1,593 | 🐛 0 | 🌐 C# | 📅 2026-11-27 - Device and background services such as jobs, Bluetooth LE, push notifications, geofencing and GPS.
+* [Shiny](https://github.com/shinyorg/shiny) ⭐ 1,593 | 🐛 0 | 🌐 C# | 📅 2026-11-29 - Device and background services such as jobs, Bluetooth LE, push notifications, geofencing and GPS.
 * [32feet.NET](https://github.com/inthehand/32feet) ⭐ 994 | 🐛 155 | 🌐 C# | 📅 2026-11-18 - Bluetooth Classic, Bluetooth LE and NFC library with an API modeled on Web Bluetooth.
 * [Datasync Community Toolkit](https://github.com/CommunityToolkit/Datasync) ⭐ 186 | 🐛 3 | 🌐 C# | 📅 2026-11-13 - Offline-capable data synchronization between client apps and an ASP.NET Core backend.
 * [Uno.SQLitePCLRaw.Wasm](https://github.com/unoplatform/Uno.SQLitePCLRaw.Wasm) ⭐ 36 | 🐛 0 | 🌐 C# | 📅 2024-10-26 - SQLitePCLRaw provider that brings SQLite, sqlite-net and EF Core to WebAssembly apps.
@@ -188,9 +188,9 @@ This is a list of **awesome resources** for users of Uno Platform. **If you find
 
 ### Compatibility
 
-* [C# Markup 2](https://github.com/VincentH-Net/CSharpForMarkup) ⭐ 842 | 🐛 7 | 🌐 C# | 📅 2026-05-29 - Concise, declarative C# UI markup with Uno Toolkit, Navigation and MVUX support and `dotnet new` templates.
+* [C# Markup 2](https://github.com/VincentH-Net/CSharpForMarkup) ⭐ 843 | 🐛 7 | 🌐 C# | 📅 2026-05-29 - Concise, declarative C# UI markup with Uno Toolkit, Navigation and MVUX support and `dotnet new` templates.
 * [Elmish.Uno](https://github.com/xperiandri/Elmish.Uno) ⭐ 16 | 🐛 10 | 🌐 F# | 📅 2025-07-22 - Half-Elmish framework for apps written in F#.
-* [Majorsilence.Forms](https://github.com/majorsilence/Majorsilence.Forms) ⭐ 13 | 🐛 21 | 🌐 C# | 📅 2026-11-26 - Cross-platform Windows Forms API that runs WinForms-style apps on desktop, mobile and WebAssembly.
+* [Majorsilence.Forms](https://github.com/majorsilence/Majorsilence.Forms) ⭐ 13 | 🐛 25 | 🌐 C# | 📅 2026-11-29 - Cross-platform Windows Forms API that runs WinForms-style apps on desktop, mobile and WebAssembly.
 * [SignalR](https://learn.microsoft.com/aspnet/core/signalr/introduction) - [Cross-Platform Real-Time Communication with Uno & SignalR](https://ian.bebbs.co.uk/posts/UnoChat) - Integration example for the SignalR framework.
 * [C# Markup](https://platform.uno/docs/articles/external/uno.extensions/doc/Learn/Markup/Overview.html) - Fluent C# API for declaring UI, including bindings, styles and resources, as an alternative to XAML.
 * [.NET MAUI Embedding](https://platform.uno/docs/articles/external/uno.extensions/doc/Learn/Maui/MauiOverview.html) - Hosts .NET MAUI controls, including third-party vendor suites, inside apps on iOS, Android, macOS and Windows.
@@ -222,12 +222,12 @@ This is a list of **awesome resources** for users of Uno Platform. **If you find
 
 ## Open-source apps
 
-* [Sefirah](https://github.com/shrimqy/Sefirah) ⭐ 3,140 | 🐛 174 | 🌐 C# | 📅 2026-11-20 - Phone Link alternative that syncs clipboard, notifications, files and media between Android and the desktop.
+* [Sefirah](https://github.com/shrimqy/Sefirah) ⭐ 3,142 | 🐛 174 | 🌐 C# | 📅 2026-11-20 - Phone Link alternative that syncs clipboard, notifications, files and media between Android and the desktop.
 * [NuGet Package Explorer](https://github.com/NuGetPackageExplorer/NuGetPackageExplorer/tree/main/Uno) ⭐ 2,551 | 🐛 109 | 🌐 C# | 📅 2026-10-08 - Source code of the Uno Platform version of NuGet Package Explorer.
-* [2fast](https://github.com/2fast-team/2fast) ⭐ 575 | 🐛 36 | 🌐 C# | 📅 2026-11-21 - Two-factor TOTP authenticator for Windows, Android, iOS, Linux and macOS.
-* [Eppie](https://github.com/Eppie-io/Eppie-App) ⭐ 424 | 🐛 70 | 🌐 C# | 📅 2026-11-25 - Encrypted peer-to-peer email client that also works with regular IMAP/SMTP accounts.
-* [Uno Calculator](https://github.com/unoplatform/calculator) ⭐ 415 | 🐛 61 | 🌐 C# | 📅 2026-10-14 - Port of the open-source Windows Calculator to C# for iOS, macOS, Android, WebAssembly and Linux.
-* [SecureFolderFS](https://github.com/securefolderfs-community/SecureFolderFS) ⭐ 287 | 🐛 7 | 🌐 C# | 📅 2026-11-23 - File encryption app that protects folders as vaults with on-the-fly encryption.
+* [2fast](https://github.com/2fast-team/2fast) ⭐ 575 | 🐛 37 | 🌐 C# | 📅 2026-11-21 - Two-factor TOTP authenticator for Windows, Android, iOS, Linux and macOS.
+* [Eppie](https://github.com/Eppie-io/Eppie-App) ⭐ 424 | 🐛 72 | 🌐 C# | 📅 2026-11-25 - Encrypted peer-to-peer email client that also works with regular IMAP/SMTP accounts.
+* [Uno Calculator](https://github.com/unoplatform/calculator) ⭐ 416 | 🐛 61 | 🌐 C# | 📅 2026-10-14 - Port of the open-source Windows Calculator to C# for iOS, macOS, Android, WebAssembly and Linux.
+* [SecureFolderFS](https://github.com/securefolderfs-community/SecureFolderFS) ⭐ 288 | 🐛 7 | 🌐 C# | 📅 2026-11-23 - File encryption app that protects folders as vaults with on-the-fly encryption.
 * [Uno Playground](https://github.com/unoplatform/Uno.Playground) ⭐ 220 | 🐛 28 | 🌐 C# | 📅 2026-10-21 - Source code of the in-browser playground, with UI samples.
 * [Strix Music](https://github.com/Arlodotexe/strix-music) ⭐ 150 | 🐛 41 | 🌐 C# | 📅 2026-05-19 - Alpha-stage music player and SDK that merges multiple music sources into a single reskinnable library.
 * [Azure Key Vault Explorer](https://github.com/cricketthomas/AzureKeyVaultExplorer) ⭐ 121 | 🐛 17 | 🌐 C# | 📅 2026-11-21 - Desktop app for finding, filtering and reading secrets, keys and certificates across Azure Key Vaults.
@@ -236,11 +236,11 @@ This is a list of **awesome resources** for users of Uno Platform. **If you find
 * [UADO](https://github.com/unoplatform/uado) ⭐ 83 | 🐛 25 | 🌐 C# | 📅 2022-04-16 - Azure DevOps backlog viewer.
 * [Ch9](https://github.com/unoplatform/Uno.Ch9) ⭐ 72 | 🐛 21 | 🌐 C# | 📅 2023-11-08 - Channel 9 browser app.
 * [Scrubbler 2](https://github.com/Scrubbler-Dev/Scrubbler-2) ⭐ 32 | 🐛 1 | 🌐 C# | 📅 2026-09-23 - Plugin-based manual scrobbler for listens that a player or service failed to submit.
-* [StoryCAD](https://github.com/storybuilder-org/StoryCAD) ⭐ 31 | 🐛 23 | 🌐 C# | 📅 2026-11-28 - Free outlining tool that helps fiction writers plan characters, plots and settings.
+* [StoryCAD](https://github.com/storybuilder-org/StoryCAD) ⭐ 31 | 🐛 23 | 🌐 C# | 📅 2026-11-29 - Free outlining tool that helps fiction writers plan characters, plots and settings.
 * [TextSpace](https://github.com/wieslawsoltes/TextSpace) ⭐ 21 | 🐛 1 | 🌐 C# | 📅 2026-09-30 - Local-first word processor with paginated editing, a ribbon and DOCX/PDF export, running on desktop and in the browser.
 * [Sentry Desktop Crash Reporter](https://github.com/getsentry/sentry-desktop-crash-reporter) ⭐ 16 | 🐛 9 | 🌐 C# | 📅 2026-11-27 - Sentry's cross-platform crash reporter that asks users for feedback and consent before submitting a report.
-* [Matroska Batch Flow](https://github.com/TimGels/Matroska-Batch-Flow) ⭐ 15 | 🐛 14 | 🌐 C# | 📅 2026-11-28 - Batch editor for Matroska (MKV) container and track properties across many files.
-* [Celbridge](https://github.com/celbridge-org/celbridge) ⭐ 14 | 🐛 67 | 🌐 C# | 📅 2026-11-28 - Workbench for building HTML-based tools for game dev teams, with Python scripting and spreadsheet support.
+* [Matroska Batch Flow](https://github.com/TimGels/Matroska-Batch-Flow) ⭐ 15 | 🐛 13 | 🌐 C# | 📅 2026-11-29 - Batch editor for Matroska (MKV) container and track properties across many files.
+* [Celbridge](https://github.com/celbridge-org/celbridge) ⭐ 14 | 🐛 67 | 🌐 C# | 📅 2026-11-29 - Workbench for building HTML-based tools for game dev teams, with Python scripting and spreadsheet support.
 * [SubZero Framework Edition](https://github.com/TekuSP/SubZeroFramework) ⭐ 13 | 🐛 7 | 🌐 C# | 📅 2026-11-19 - Fan control and thermal telemetry app for Framework laptops on Windows and Linux.
 * [DotUninstall](https://github.com/lextudio/DotUninstall) ⭐ 12 | 🐛 1 | 🌐 C# | 📅 2026-11-15 - Graphical front end for the dotnet-core-uninstall tool that removes old .NET SDKs and runtimes on Windows and macOS.
 * [Recurrents](https://github.com/morning4coffe-dev/recurrents) ⭐ 11 | 🐛 16 | 🌐 C# | 📅 2026-08-22 - Subscription tracker with payment reminders and spending overview.
@@ -360,4 +360,4 @@ Your contributions are welcome! Please read the [contribution guidelines](contri
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
